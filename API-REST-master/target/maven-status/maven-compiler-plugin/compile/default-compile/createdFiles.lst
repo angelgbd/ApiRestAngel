@@ -1,0 +1,7 @@
+repos\ProfileRepo.class
+services\ProfileService.class
+configuracion\JakartaRestConfiguration.class
+DTOS\profileDTO.class
+util\ConexionBD.class
+org\itson\api_matchmaker\resources\JakartaEE10Resource.class
+API\PerfilesResource.class
